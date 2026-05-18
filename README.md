@@ -306,14 +306,6 @@ math-beamer-slides-skill-repo/
 `-- README.md
 ```
 
-## Maintenance
-
-- Keep [`math-beamer-slides-skill/SKILL.md`](./math-beamer-slides-skill/SKILL.md) and [`math-beamer-slides-skill/references/`](./math-beamer-slides-skill/references/) as the source of truth.
-- Keep platform files compact and synchronized when core behavior changes.
-- Keep Cline, Cursor, and GitHub path-specific rules scoped to `.tex`, `.bib`, and `.sty`.
-- Update validation scripts and README smoke tests together.
-- Keep repository-level metadata, such as `.gitignore`, `.gitattributes`, `LICENSE`, and this README, at the repository root.
-
 ## Acknowledgements
 
 Thanks to OpenAI Codex for assistance in developing and refining this skill.
