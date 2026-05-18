@@ -1,0 +1,4 @@
+interface:
+  display_name: "Math Beamer Slides"
+  short_description: "Create rigorous mathematical Beamer slides"
+  default_prompt: "Use $math-beamer-slides-skill to create a rigorous Beamer talk from this math paper."

@@ -1,0 +1,203 @@
+\documentclass[10pt,aspectratio=169]{beamer}
+
+\usetheme{Warsaw}
+\usecolortheme{default}
+\setbeamertemplate{theorems}[numbered]
+\setbeamertemplate{footline}{%
+  \hfill\insertframenumber{} / \inserttotalframenumber\hspace*{2mm}\vspace*{1mm}}
+
+\usepackage{mathtools,amssymb,amsfonts,bm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathreplacing,calc}
+
+\definecolor{refBlue}{RGB}{55,55,180}
+\definecolor{refDark}{RGB}{0,0,0}
+\definecolor{positive}{RGB}{55,55,180}
+\definecolor{negative}{RGB}{80,80,80}
+\definecolor{emphasis}{RGB}{0,0,0}
+\definecolor{neutral}{gray}{0.55}
+\setbeamercolor{normal text}{fg=black,bg=white}
+\setbeamercolor{structure}{fg=refBlue}
+\setbeamercolor{section in head/foot}{fg=white,bg=refDark}
+\setbeamercolor{section in head/foot shaded}{fg=gray!65,bg=refDark}
+\setbeamercolor{subsection in head/foot}{fg=white,bg=refBlue}
+\setbeamercolor{subsection in head/foot shaded}{fg=white,bg=refBlue}
+\setbeamercolor{frametitle}{fg=white,bg=refBlue}
+
+\makeatletter
+\setbeamertemplate{headline}{%
+  \leavevmode%
+  \@tempdimb=2.4375ex%
+  \multiply\@tempdimb by\beamer@sectionmax%
+  \ifdim\@tempdimb>0pt%
+    \advance\@tempdimb by 1.125ex%
+    \hbox{%
+      \begin{beamercolorbox}[wd=.5\paperwidth,ht=\@tempdimb,dp=0pt,right]{section in head/foot}%
+        \vbox to\@tempdimb{\vfil\insertsectionnavigation{.48\paperwidth}\vfil}%
+      \end{beamercolorbox}%
+      \begin{beamercolorbox}[wd=.5\paperwidth,ht=\@tempdimb,dp=0pt]{subsection in head/foot}%
+        \vbox to\@tempdimb{\vfil\insertsubsectionnavigation{.48\paperwidth}\vfil}%
+      \end{beamercolorbox}%
+    }%
+  \fi%
+}
+\makeatother
+
+\newcommand{\pos}[1]{\textcolor{positive}{#1}}
+\newcommand{\con}[1]{\textcolor{negative}{#1}}
+\newcommand{\HL}[1]{\textcolor{emphasis}{#1}}
+\newcommand{\outlineitem}[1]{\item \textcolor{refBlue}{#1}}
+\newcommand{\outlineitemlink}[2]{\item \hyperlink{#1}{\textcolor{refBlue}{#2}}}
+\newcommand{\outlinesubitemlink}[2]{\item \hyperlink{#1}{#2}}
+\newcommand{\outlineanchor}[1]{\hypertarget{#1}{}}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prb}{\mathbb{P}}
+\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+
+\title[<Short Running Title>]{<Full Talk Title>}
+\author{<Presenter>\\{\small Joint works with <Collaborators>}}
+\institute{<Department or School>\\<Institution>\\<email@example.edu>}
+\date{<Venue>\\<Month Day, Year>}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+\begin{enumerate}
+  \outlineitemlink{frame-background-motivation}{Background and Motivation}
+  \outlineitemlink{frame-problem-setting}{Problem Setting}
+  \outlineitemlink{frame-main-results}{Main Results}
+  \outlineitemlink{frame-proof-ideas}{Proof Ideas}
+  \outlineitemlink{frame-discussion}{Discussion}
+\end{enumerate}
+\end{frame}
+
+\section{Background}
+
+\begin{frame}{Background and Motivation}
+\outlineanchor{frame-background-motivation}
+\begin{itemize}
+  \item Replace this with the motivating mathematical question.
+  \item State the obstruction before introducing dense notation.
+\end{itemize}
+\end{frame}
+
+\section{Problem Setting}
+
+\begin{frame}{Problem Setting}
+\outlineanchor{frame-problem-setting}
+\begin{definition}
+Replace this with the central object and its domain.
+\end{definition}
+\end{frame}
+
+\section{Main Results}
+
+\begin{frame}{Main Results}
+\outlineanchor{frame-main-results}
+\begin{theorem}
+Replace this with the main theorem, including assumptions and conclusion.
+\end{theorem}
+\end{frame}
+
+\section{Proof Ideas}
+
+\begin{frame}{Proof Ideas}
+\outlineanchor{frame-proof-ideas}
+\begin{itemize}
+  \item State the proof roadmap.
+  \item Name the key lemma or reduction.
+\end{itemize}
+\end{frame}
+
+\section{Discussion}
+
+\begin{frame}{Discussion}
+\outlineanchor{frame-discussion}
+\begin{itemize}
+  \item Summarize the mathematical contribution.
+  \item State limitations or open questions.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Publications}
+\small
+\begin{thebibliography}{9}
+  \bibitem{source1}
+  <Authors>.
+  \newblock \emph{<Paper Title>}.
+  \newblock <Journal or Conference>, <Year>.
+
+  \bibitem{source2}
+  <Authors>.
+  \newblock \emph{<Second Paper Title>}.
+  \newblock arXiv:<identifier>, <Year>.
+\end{thebibliography}
+\end{frame}
+
+\begin{frame}{Thank You}
+\centering
+{\Large Thank you}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% Reusable mathematical statement frame patterns.
+% Copy or uncomment a pattern, then replace placeholders with source-specific
+% objects, assumptions, quantifiers, conclusions, and citations.
+
+% Definition pattern: motivation -> formal definition -> immediate consequence.
+% \begin{frame}{Definition: <Central Property>}
+% \outlineanchor{frame-definition-central-property}
+% We need this condition because <motivation before dense notation>.
+%
+% \begin{definition}[<Named property>]
+% A <object> is called <property> if, for all <variables>,
+% \[
+%   <formal condition>.
+% \]
+% \end{definition}
+%
+% \textbf{Immediate consequence}: <one consequence used later>.
+% \end{frame}
+
+% Assumption pattern: model ingredients -> scope of the guarantee.
+% \begin{frame}{Assumptions}
+% \outlineanchor{frame-assumptions}
+% \begin{block}{Standing assumptions}
+% \begin{itemize}
+%   \item Data/model: <sampling model, domain, or structural condition>.
+%   \item Regularity: <boundedness, smoothness, incoherence, or independence>.
+%   \item Parameters: <dimension, sample size, noise level, or scaling regime>.
+% \end{itemize}
+% \end{block}
+%
+% \textbf{Scope}: <finite-sample, asymptotic, high-probability, or expected guarantee>.
+% \end{frame}
+
+% Theorem pattern: informal statement -> formal theorem -> interpretation.
+% \begin{frame}{Main Result: <Guarantee>}
+% \outlineanchor{frame-main-result}
+% Informally: <one-sentence interpretation before the formal statement>.
+%
+% \begin{theorem}[<Source theorem name or number>]
+% Let <objects and parameters> satisfy <assumptions>.
+% Then, with <probability/scope>,
+% \[
+%   <formal conclusion>.
+% \]
+% \end{theorem}
+%
+% \textbf{Key point}: <what the theorem improves, explains, or guarantees>.
+% \end{frame}
+
+\end{document}

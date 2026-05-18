@@ -1,0 +1,174 @@
+% Reusable experimental figure and table frame patterns.
+% Copy the relevant frame into a deck and replace the title, anchor, asset paths,
+% captions, numeric values, and takeaway text.
+
+% Single main experimental figure slide.
+\begin{frame}{Main Experimental Result}
+\outlineanchor{frame-main-experiment}
+\centering
+\includegraphics[
+  width=.84\textwidth,
+  height=.60\textheight,
+  keepaspectratio
+]{figures/paper1-fig3-convergence.pdf}
+
+\vspace{0.4em}
+{\small
+\textbf{Takeaway.}
+The proposed method remains stable as the corruption ratio increases.
+}
+\end{frame}
+
+% Two-panel experimental figure slide.
+% Use only when both panels answer the same question and remain readable.
+\begin{frame}{Ablation Study}
+\outlineanchor{frame-ablation-study}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+\centering
+\includegraphics[
+  width=\textwidth,
+  height=.52\textheight,
+  keepaspectratio
+]{figures/fig4a.pdf}
+
+{\scriptsize Varying rank}
+\end{column}
+\begin{column}{.48\textwidth}
+\centering
+\includegraphics[
+  width=\textwidth,
+  height=.52\textheight,
+  keepaspectratio
+]{figures/fig4b.pdf}
+
+{\scriptsize Varying noise level}
+\end{column}
+\end{columns}
+
+\vspace{0.4em}
+{\small \textbf{Takeaway.} The recovery trend is stable across both regimes.}
+\end{frame}
+
+% Three-panel metric comparison slide.
+% Use after splitting a dense multi-panel figure by columns, when each column is
+% a metric and the slide compares that metric across regimes.
+\begin{frame}{Metric Across Regimes}
+\outlineanchor{frame-metric-across-regimes}
+\begin{columns}[T]
+\begin{column}{.32\textwidth}
+\centering
+\includegraphics[
+  width=\textwidth,
+  height=.48\textheight,
+  keepaspectratio
+]{figures/paper1-fig4a-metric.pdf}
+
+{\scriptsize Regime 1}
+\end{column}
+\begin{column}{.32\textwidth}
+\centering
+\includegraphics[
+  width=\textwidth,
+  height=.48\textheight,
+  keepaspectratio
+]{figures/paper1-fig4e-metric.pdf}
+
+{\scriptsize Regime 2}
+\end{column}
+\begin{column}{.32\textwidth}
+\centering
+\includegraphics[
+  width=\textwidth,
+  height=.48\textheight,
+  keepaspectratio
+]{figures/paper1-fig4i-metric.pdf}
+
+{\scriptsize Regime 3}
+\end{column}
+\end{columns}
+
+\vspace{0.4em}
+{\small \textbf{Takeaway.} The metric shows the same qualitative trend across regimes.}
+\end{frame}
+
+% Four-panel setting trace slide.
+% Use after splitting a dense multi-panel figure by rows, when each row is an
+% experimental setting and the slide explains several metrics in that setting.
+\begin{frame}{Experimental Trace In One Setting}
+\outlineanchor{frame-experimental-trace-setting}
+\begin{columns}[T]
+\begin{column}{.48\textwidth}
+\centering
+\includegraphics[
+  width=\textwidth,
+  height=.26\textheight,
+  keepaspectratio
+]{figures/paper1-fig4a-loss.pdf}
+
+{\scriptsize Loss}
+
+\vspace{0.35em}
+\includegraphics[
+  width=\textwidth,
+  height=.26\textheight,
+  keepaspectratio
+]{figures/paper1-fig4c-alignment.pdf}
+
+{\scriptsize Alignment}
+\end{column}
+\begin{column}{.48\textwidth}
+\centering
+\includegraphics[
+  width=\textwidth,
+  height=.26\textheight,
+  keepaspectratio
+]{figures/paper1-fig4b-gradient-norm.pdf}
+
+{\scriptsize Gradient norm}
+
+\vspace{0.35em}
+\includegraphics[
+  width=\textwidth,
+  height=.26\textheight,
+  keepaspectratio
+]{figures/paper1-fig4d-relative-error.pdf}
+
+{\scriptsize Relative error}
+\end{column}
+\end{columns}
+
+\vspace{0.35em}
+{\small \textbf{Takeaway.} The four metrics describe the same optimization phase in this setting.}
+\end{frame}
+
+% Full multi-panel reference slide.
+% Use in backup or as a brief figure map only; avoid this in the main deck when
+% axes, legends, labels, or panel captions are unreadable.
+\begin{frame}{Full Multi-Panel Result}
+\outlineanchor{frame-full-multipanel-result}
+\centering
+\includegraphics[
+  width=.95\textwidth,
+  height=.68\textheight,
+  keepaspectratio
+]{figures/paper1-fig4-full.pdf}
+
+\vspace{0.35em}
+{\small \textbf{Reference.} Full source-paper figure; main slides split the readable panels by metric or setting.}
+\end{frame}
+
+% Cropped quantitative comparison table.
+% Prefer a cropped source-paper table image; keep the table on one slide.
+\begin{frame}{Quantitative Comparison}
+\outlineanchor{frame-quantitative-comparison}
+\centering
+\includegraphics[
+  width=.92\textwidth,
+  height=.62\textheight,
+  keepaspectratio
+]{figures/paper1-table2-results.pdf}
+
+\vspace{0.5em}
+{\small \textbf{Takeaway.} The proposed method improves accuracy and success rate.}
+\end{frame}

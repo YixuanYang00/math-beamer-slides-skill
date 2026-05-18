@@ -1,0 +1,201 @@
+\documentclass[10pt,aspectratio=169]{ctexbeamer}
+
+\usetheme{Warsaw}
+\usecolortheme{default}
+\setbeamertemplate{theorems}[numbered]
+\setbeamertemplate{footline}{%
+  \hfill\insertframenumber{} / \inserttotalframenumber\hspace*{2mm}\vspace*{1mm}}
+
+\usepackage{mathtools,amssymb,amsfonts,bm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathreplacing,calc}
+
+\definecolor{refBlue}{RGB}{55,55,180}
+\definecolor{refDark}{RGB}{0,0,0}
+\definecolor{positive}{RGB}{55,55,180}
+\definecolor{negative}{RGB}{80,80,80}
+\definecolor{emphasis}{RGB}{0,0,0}
+\definecolor{neutral}{gray}{0.55}
+\setbeamercolor{normal text}{fg=black,bg=white}
+\setbeamercolor{structure}{fg=refBlue}
+\setbeamercolor{section in head/foot}{fg=white,bg=refDark}
+\setbeamercolor{section in head/foot shaded}{fg=gray!65,bg=refDark}
+\setbeamercolor{subsection in head/foot}{fg=white,bg=refBlue}
+\setbeamercolor{subsection in head/foot shaded}{fg=white,bg=refBlue}
+\setbeamercolor{frametitle}{fg=white,bg=refBlue}
+
+\makeatletter
+\setbeamertemplate{headline}{%
+  \leavevmode%
+  \@tempdimb=2.4375ex%
+  \multiply\@tempdimb by\beamer@sectionmax%
+  \ifdim\@tempdimb>0pt%
+    \advance\@tempdimb by 1.125ex%
+    \hbox{%
+      \begin{beamercolorbox}[wd=.5\paperwidth,ht=\@tempdimb,dp=0pt,right]{section in head/foot}%
+        \vbox to\@tempdimb{\vfil\insertsectionnavigation{.48\paperwidth}\vfil}%
+      \end{beamercolorbox}%
+      \begin{beamercolorbox}[wd=.5\paperwidth,ht=\@tempdimb,dp=0pt]{subsection in head/foot}%
+        \vbox to\@tempdimb{\vfil\insertsubsectionnavigation{.48\paperwidth}\vfil}%
+      \end{beamercolorbox}%
+    }%
+  \fi%
+}
+\makeatother
+
+\newcommand{\pos}[1]{\textcolor{positive}{#1}}
+\newcommand{\con}[1]{\textcolor{negative}{#1}}
+\newcommand{\HL}[1]{\textcolor{emphasis}{#1}}
+\newcommand{\outlineitem}[1]{\item \textcolor{refBlue}{#1}}
+\newcommand{\outlineitemlink}[2]{\item \hyperlink{#1}{\textcolor{refBlue}{#2}}}
+\newcommand{\outlinesubitemlink}[2]{\item \hyperlink{#1}{#2}}
+\newcommand{\outlineanchor}[1]{\hypertarget{#1}{}}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prb}{\mathbb{P}}
+\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+
+\title[<短标题>]{<中文报告题目>}
+\author{<报告人>\\{\small 合作工作：<合作者>}}
+\institute{<学院或系>\\<学校>\\<email@example.edu>}
+\date{<报告地点>\\<日期>}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{目录}
+\begin{enumerate}
+  \outlineitemlink{frame-background-motivation}{背景与动机}
+  \outlineitemlink{frame-problem-setting}{问题设置}
+  \outlineitemlink{frame-main-results}{主要结果}
+  \outlineitemlink{frame-proof-ideas}{证明思路}
+  \outlineitemlink{frame-discussion}{讨论}
+\end{enumerate}
+\end{frame}
+
+\section{背景}
+
+\begin{frame}{背景与动机}
+\outlineanchor{frame-background-motivation}
+\begin{itemize}
+  \item 在这里替换为核心数学问题。
+  \item 先说明困难，再引入密集记号。
+\end{itemize}
+\end{frame}
+
+\section{问题设置}
+
+\begin{frame}{问题设置}
+\outlineanchor{frame-problem-setting}
+\begin{definition}
+在这里替换为中心对象及其定义域。
+\end{definition}
+\end{frame}
+
+\section{主要结果}
+
+\begin{frame}{主要结果}
+\outlineanchor{frame-main-results}
+\begin{theorem}
+在这里替换为主要定理，包括假设和结论。
+\end{theorem}
+\end{frame}
+
+\section{证明思路}
+
+\begin{frame}{证明思路}
+\outlineanchor{frame-proof-ideas}
+\begin{itemize}
+  \item 给出证明路线图。
+  \item 说明关键引理或归约。
+\end{itemize}
+\end{frame}
+
+\section{讨论}
+
+\begin{frame}{讨论}
+\outlineanchor{frame-discussion}
+\begin{itemize}
+  \item 总结数学贡献。
+  \item 说明限制或开放问题。
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Publications}
+\small
+\begin{thebibliography}{9}
+  \bibitem{source1}
+  <作者>.
+  \newblock \emph{<论文题目>}.
+  \newblock <期刊或会议>, <年份>.
+
+  \bibitem{source2}
+  <作者>.
+  \newblock \emph{<第二篇论文题目>}.
+  \newblock arXiv:<编号>, <年份>.
+\end{thebibliography}
+\end{frame}
+
+\begin{frame}{谢谢}
+\centering
+{\Large 谢谢}
+\end{frame}
+
+% ---------------------------------------------------------------------------
+% 可复用的数学陈述页模板。
+% 复制或取消注释后，替换为具体对象、假设、量词、结论和来源编号。
+
+% 定义页模板：动机 -> 正式定义 -> 直接后果。
+% \begin{frame}{定义：<核心性质>}
+% \outlineanchor{frame-definition-central-property}
+% 我们需要这个条件，因为<先说明引入该定义的动机>。
+%
+% \begin{definition}[<命名性质>]
+% 称<object>满足<property>，如果对所有<variables>，
+% \[
+%   <formal condition>.
+% \]
+% \end{definition}
+%
+% \textbf{直接后果}：<后续会用到的一个后果>。
+% \end{frame}
+
+% 假设页模板：模型要素 -> 保证的适用范围。
+% \begin{frame}{假设}
+% \outlineanchor{frame-assumptions}
+% \begin{block}{基本假设}
+% \begin{itemize}
+%   \item 数据/模型：<采样模型、定义域或结构条件>。
+%   \item 正则性：<有界性、光滑性、非相干性或独立性>。
+%   \item 参数：<维数、样本量、噪声水平或标度关系>。
+% \end{itemize}
+% \end{block}
+%
+% \textbf{适用范围}：<有限样本、渐近、高概率或期望意义下的保证>。
+% \end{frame}
+
+% 定理页模板：非正式表述 -> 正式定理 -> 解释。
+% \begin{frame}{主要结果：<保证>}
+% \outlineanchor{frame-main-result}
+% 非正式地说：<在正式陈述前给出一句解释>。
+%
+% \begin{theorem}[<来源定理名称或编号>]
+% 设<对象和参数>满足<假设>。则在<概率/范围>下，
+% \[
+%   <formal conclusion>.
+% \]
+% \end{theorem}
+%
+% \textbf{关键点}：<该定理改进、解释或保证了什么>。
+% \end{frame}
+
+\end{document}
